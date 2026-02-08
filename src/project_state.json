@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website content project: create ready-to-use Simple English copy for an India-focused Instagram paid promotion platform connecting brands with Instagram creators, including key pages, CTAs, WhatsApp support text, and legal terms/disclaimer (no code). Brand/site name is set to \"GROWTH PROMOTION\" and the visual theme should be professional designer-style in black & white.",
+  "architectural_notes": [
+    "Content-only deliverable: provide clean ready-to-use website text; do not include coding.",
+    "Audience/location constraints: India; language is Simple English; tone professional, trustworthy, beginner-friendly.",
+    "Include CTAs throughout and provide WhatsApp support callout text.",
+    "Required forms: Creator registration (Name, Instagram Username, Followers, Category, Price, WhatsApp) and Brand enquiry (Brand Name, Budget, Promotion Type, Target Audience, Contact).",
+    "Brand/site name decision: use \"GROWTH PROMOTION\" as the website name.",
+    "Visual direction update: professional designer-style look with a black & white color theme."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Edit Images\n- Convert to a monochrome black & white logo style (logo-instapromo.dim_512x512.png > logo-instapromo.dim_512x512.png)\n- Convert to a monochrome black & white hero image style (hero-collaboration.dim_1600x900.png > hero-collaboration.dim_1600x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-multi-page-marketing-website-in-simple-english-india-focused-for-an-instagram-paid-promotion-platform-that-connects-brands-with-instagram-creators-with-the-following-pages-and-navigation-home-join-as-creator-hire-creators-for-brands-about-us-contact-us-terms-disclaimer",
+      "title": "Create a multi-page marketing website in Simple English (India-focused) for an Instagram paid promotion platform that connects Brands with Instagram Creators, with the following pages and navigation: Home, Join as Creator, Hire Creators (For Brands), About Us, Contact Us, Terms & Disclaimer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-consistent-modern-visual-theme-for-the-website-colors-typography-spacing-button-styles-section-layout-suitable-for-a-professional-indian-b2b-b2c-marketplace-avoid-a-blue-purple-primary-palette-unless-explicitly-requested",
+      "title": "Add a consistent, modern visual theme for the website (colors, typography, spacing, button styles, section layout) suitable for a professional Indian B2B/B2C marketplace; avoid a blue/purple primary palette unless explicitly requested.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-home-page-copy-and-layout-including-a-strong-headline-short-description-two-primary-buttons-labeled-exactly-join-as-creator-and-hire-creators-sections-for-benefits-for-brands-benefits-for-creators-a-trust-section-and-clear-call-to-action-lines",
+      "title": "Implement Home page copy and layout including: a strong headline, short description, two primary buttons labeled exactly \"Join as Creator\" and \"Hire Creators\", sections for Benefits for Brands, Benefits for Creators, a Trust section, and clear call-to-action lines.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-3-modern-website-name-suggestions-and-display-them-on-the-site-as-the-brand-name-option-pick-one-as-the-default-visible-site-name-but-also-show-the-other-two-as-alternatives-on-the-about-page-or-footer",
+      "title": "Provide 3 modern website name suggestions and display them on the site as the brand name option (pick one as the default visible site name, but also show the other two as alternatives on the About page or footer).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-join-as-creator-page-with-a-clear-benefits-section-and-a-creator-registration-form-containing-exactly-these-fields-name-instagram-username-followers-category-price-whatsapp-include-friendly-helper-text-for-beginners-and-a-clear-submit-cta",
+      "title": "Build the \"Join as Creator\" page with: a clear benefits section and a creator registration form containing exactly these fields: Name, Instagram Username, Followers, Category, Price, WhatsApp. Include friendly helper text for beginners and a clear submit CTA.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-hire-creators-for-brands-page-with-a-simple-process-explanation-and-a-brand-enquiry-form-containing-exactly-these-fields-brand-name-budget-promotion-type-target-audience-contact-include-a-clear-submit-cta-and-beginner-friendly-guidance",
+      "title": "Build the \"Hire Creators (For Brands)\" page with: a simple process explanation and a brand enquiry form containing exactly these fields: Brand Name, Budget, Promotion Type, Target Audience, Contact. Include a clear submit CTA and beginner-friendly guidance.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-about-us-page-copy-that-clearly-explains-the-platform-purpose-brands-find-creators-creators-get-paid-collaborations-who-it-is-for-small-medium-brands-and-creators-with-5k-500k-followers-and-key-trust-points-clear-communication-transparent-expectations",
+      "title": "Create the About Us page copy that clearly explains the platform purpose (brands find creators; creators get paid collaborations), who it is for (small/medium brands and creators with 5k–500k followers), and key trust points (clear communication, transparent expectations).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-contact-us-page-including-a-whatsapp-support-cta-text-and-button-link-an-email-contact-section-and-clear-guidance-on-expected-response-time-the-whatsapp-cta-must-be-written-as-ready-to-use-website-text",
+      "title": "Create the Contact Us page including: a WhatsApp support CTA text (and button/link), an email/contact section, and clear guidance on expected response time. The WhatsApp CTA must be written as ready-to-use website text.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-terms-disclaimer-page-with-clear-india-appropriate-disclaimer-text-explaining-the-platform-is-a-connector-introducer-does-not-guarantee-results-and-that-instagram-is-not-affiliated-include-basic-terms-covering-responsibility-payments-handled-between-parties-unless-otherwise-agreed-and-acceptable-use-keep-language-simple-and-trustworthy",
+      "title": "Create the Terms & Disclaimer page with: clear, India-appropriate disclaimer text explaining the platform is a connector/introducer, does not guarantee results, and that Instagram is not affiliated; include basic terms covering responsibility, payments handled between parties (unless otherwise agreed), and acceptable use. Keep language simple and trustworthy.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-site-wide-footer-containing-links-to-all-required-pages-short-trust-microcopy-and-a-compact-disclaimer-snippet-1-2-lines-that-links-to-the-full-terms-disclaimer-page",
+      "title": "Add a site-wide footer containing: links to all required pages, short trust microcopy, and a compact disclaimer snippet (1–2 lines) that links to the full Terms & Disclaimer page.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-place-the-requested-needed-static-images-under-frontend-public-assets-generated-and-render-them-appropriately-logo-in-header-footer-hero-illustrations-on-home-section-headers-do-not-serve-generated-images-via-the-backend",
+      "title": "Generate and place the requested/needed static images under frontend/public/assets/generated and render them appropriately (logo in header/footer; hero/illustrations on Home/section headers). Do not serve generated images via the backend.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-site-brand-name-to-growth-promotion-everywhere-it-is-displayed-header-top-navigation-footer-page-metadata-seo-where-applicable-by-updating-the-central-brand-content-source",
+      "title": "Update the site brand name to \"GROWTH PROMOTION\" everywhere it is displayed (header/top navigation, footer, page metadata/SEO where applicable) by updating the central brand content source.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restyle-the-website-to-a-professional-designer-style-black-white-theme-by-updating-global-theme-tokens-and-ensuring-key-ui-elements-navigation-buttons-cards-sections-icons-use-monochrome-colors-with-consistent-contrast-and-hierarchy",
+      "title": "Restyle the website to a professional designer-style black & white theme by updating global theme tokens and ensuring key UI elements (navigation, buttons, cards, sections, icons) use monochrome colors with consistent contrast and hierarchy.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-existing-generated-marketing-images-to-match-the-black-white-visual-direction-monochrome-while-keeping-the-same-filenames-paths-so-existing-references-continue-to-work",
+      "title": "Update existing generated marketing images to match the black & white visual direction (monochrome) while keeping the same filenames/paths so existing references continue to work.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Suggest 3 modern website names for the Instagram paid promotion platform",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Write Home page website copy (headline, description, Join/Hire buttons, benefits for brands/creators, trust section, CTAs)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Write 'Join as Creator' page copy including benefits and creator registration form field list",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Write 'Hire Creators (For Brands)' page copy including process and brand enquiry form field list",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Write About Us page copy (professional, trustworthy, beginner-friendly)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Write Contact Us page copy including WhatsApp support CTA text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Write Terms & Disclaimer page copy including disclaimer text",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "GROWTH PROMOTION",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

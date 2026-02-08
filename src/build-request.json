@@ -1,0 +1,92 @@
+{
+  "kind": "build_request",
+  "title": "Apply black & white professional theme and rename brand to GROWTH PROMOTION",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Update the site brand name to \"GROWTH PROMOTION\" everywhere it is displayed (header/top navigation, footer, page metadata/SEO where applicable) by updating the central brand content source.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Make it professional designers and black and white colour and change name GROWTH PROMOTION"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The visible site name in the top navigation reads exactly \"GROWTH PROMOTION\".",
+        "The visible site name in the footer reads exactly \"GROWTH PROMOTION\".",
+        "No old default brand name (e.g., \"CreatorConnect\") appears anywhere in the UI text."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Restyle the website to a professional designer-style black & white theme by updating global theme tokens and ensuring key UI elements (navigation, buttons, cards, sections, icons) use monochrome colors with consistent contrast and hierarchy.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Make it professional designers and black and white colour"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Global theme tokens in frontend/src/index.css use a black/white/gray palette (no green/orange or other colored accents for primary/accent/ring/chart variables).",
+        "Primary and accent button styles render in monochrome (e.g., black background with white text, grayscale hover states) across the site including TopNav and Home page CTAs.",
+        "Home page gradient sections and accent highlights are converted to grayscale (no colored gradients or colored accent backgrounds).",
+        "Icons that previously used accent coloring render in monochrome (black/white/gray) while remaining visually clear on both light and dark backgrounds (if dark mode is supported)."
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Update existing generated marketing images to match the black & white visual direction (monochrome) while keeping the same filenames/paths so existing references continue to work.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "black and white colour"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The existing logo image used in the header and footer appears in a black & white style (no color accents) and remains legible at small sizes.",
+        "The existing hero image used on the Home page appears in black & white style (no color accents) and retains adequate contrast and clarity.",
+        "No broken image links occur; pages still load images from the same /assets/generated/... paths."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (compose existing components instead).",
+    "Do not edit any immutable paths listed in SYSTEM_CONTEXT (e.g., frontend/src/hooks/useInternetIdentity.ts(x), frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
+    "Keep backend architecture unchanged (single Motoko actor); no backend changes are required for this request."
+  ],
+  "nonGoals": [
+    "Changing the form fields, validation rules, or submission flows for Creator Registration or Brand Enquiry.",
+    "Adding new pages, features, or authentication changes.",
+    "Integrating third-party design systems beyond the existing Tailwind/Shadcn setup."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": [
+      "Convert to a monochrome black & white logo style (logo-instapromo.dim_512x512.png > logo-instapromo.dim_512x512.png)",
+      "Convert to a monochrome black & white hero image style (hero-collaboration.dim_1600x900.png > hero-collaboration.dim_1600x900.png)"
+    ]
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Professional designer-style black & white visual theme",
+      "Brand name: GROWTH PROMOTION"
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

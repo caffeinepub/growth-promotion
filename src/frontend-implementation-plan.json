@@ -1,0 +1,106 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Black & white professional theme + rename brand to GROWTH PROMOTION",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Rename the product brand to “GROWTH PROMOTION” everywhere by updating the central brand content source and SEO metadata.",
+      "acceptanceCriteria": [
+        "The visible site name in the top navigation reads exactly \"GROWTH PROMOTION\".",
+        "The visible site name in the footer reads exactly \"GROWTH PROMOTION\".",
+        "No old default brand name (e.g., \"CreatorConnect\") appears anywhere in the UI text."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/brand.ts",
+          "operation": "modify",
+          "description": "Update the central exported brand constant(s) so SITE_NAME resolves to exactly \"GROWTH PROMOTION\"; ensure any other exported name options do not reintroduce the old default brand string."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the document <title> (and any other brand-bearing metadata present) to use \"GROWTH PROMOTION\" and remove any occurrence of the old brand name."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Convert the site styling to a professional black & white theme by updating global theme tokens and normalizing accent usage across key UI elements (nav, buttons, cards, sections, icons).",
+      "acceptanceCriteria": [
+        "Global theme tokens in frontend/src/index.css use a black/white/gray palette (no green/orange or other colored accents for primary/accent/ring/chart variables).",
+        "Primary and accent button styles render in monochrome (e.g., black background with white text, grayscale hover states) across the site including TopNav and Home page CTAs.",
+        "Home page gradient sections and accent highlights are converted to grayscale (no colored gradients or colored accent backgrounds).",
+        "Icons that previously used accent coloring render in monochrome (black/white/gray) while remaining visually clear on both light and dark backgrounds (if dark mode is supported)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Replace the existing warm neutral + green/orange accent CSS variables with a monochrome black/white/gray palette for background/foreground, primary, secondary, muted, accent, ring, and chart variables (including dark mode tokens) while maintaining accessible contrast."
+        },
+        {
+          "path": "frontend/src/components/TopNav.tsx",
+          "operation": "modify",
+          "description": "Adjust Tailwind utility usage so navigation CTA/button styling is monochrome (no colored accents), aligned with the updated global tokens; ensure logo + brand text remain high-contrast and professional."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Update hero/CTA sections to ensure gradients and highlighted areas resolve to grayscale with the new tokens, and switch any explicit accent/primary button and icon color utilities to monochrome-friendly choices."
+        },
+        {
+          "path": "frontend/src/pages/AboutUsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure hero gradient and icon highlight utilities render in monochrome, and update any accent-border/highlight classes to grayscale equivalents consistent with the black & white theme."
+        },
+        {
+          "path": "frontend/src/pages/ContactUsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure hero gradient, CTA button/link emphasis, and icon highlights render in monochrome (including email link styling) with consistent grayscale hierarchy."
+        },
+        {
+          "path": "frontend/src/pages/HireCreatorsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure hero gradient, step indicators, success state accents, and icons use monochrome styling (remove any non-grayscale accent appearance via class choices aligned with updated tokens)."
+        },
+        {
+          "path": "frontend/src/pages/JoinAsCreatorPage.tsx",
+          "operation": "modify",
+          "description": "Ensure hero gradient, benefit icons, and success state accents use monochrome styling consistent with the updated black/white/gray theme."
+        },
+        {
+          "path": "frontend/src/pages/TermsDisclaimerPage.tsx",
+          "operation": "modify",
+          "description": "Ensure hero gradient, alert borders/icons, and section icon accents render in monochrome without colored highlights."
+        },
+        {
+          "path": "frontend/src/components/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Remove any remaining colored decorative accents (e.g., the red heart fill/text classes) and ensure footer UI uses only monochrome grayscale styling consistent with the updated theme tokens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Update existing generated marketing images to monochrome black & white while preserving the same filenames/paths.",
+      "acceptanceCriteria": [
+        "The existing logo image used in the header and footer appears in a black & white style (no color accents) and remains legible at small sizes.",
+        "The existing hero image used on the Home page appears in black & white style (no color accents) and retains adequate contrast and clarity.",
+        "No broken image links occur; pages still load images from the same /assets/generated/... paths."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/logo-instapromo.dim_512x512.png",
+          "operation": "modify",
+          "description": "Replace the existing image content with a monochrome black & white logo treatment while keeping the exact same filename and path to preserve all current references."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-collaboration.dim_1600x900.png",
+          "operation": "modify",
+          "description": "Replace the existing image content with a monochrome black & white hero image treatment while keeping the exact same filename and path to preserve all current references."
+        }
+      ]
+    }
+  ]
+}

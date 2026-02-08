@@ -1,0 +1,69 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-site-brand-name-to-growth-promotion-everywhere-it-is-displayed-header-top-navigation-footer-page-metadata-seo-where-applicable-by-updating-the-central-brand-content-source",
+      "featureTitle": "Update the site brand name to \"GROWTH PROMOTION\" everywhere it is displayed (header/top navigation, footer, page metadata/SEO where applicable) by updating the central brand content source.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/content/brand.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-restyle-the-website-to-a-professional-designer-style-black-white-theme-by-updating-global-theme-tokens-and-ensuring-key-ui-elements-navigation-buttons-cards-sections-icons-use-monochrome-colors-with-consistent-contrast-and-hierarchy",
+      "featureTitle": "Restyle the website to a professional designer-style black & white theme by updating global theme tokens and ensuring key UI elements (navigation, buttons, cards, sections, icons) use monochrome colors with consistent contrast and hierarchy.",
+      "files": [
+        "frontend/src/components/SiteFooter.tsx",
+        "frontend/src/components/TopNav.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/AboutUsPage.tsx",
+        "frontend/src/pages/ContactUsPage.tsx",
+        "frontend/src/pages/HireCreatorsPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/JoinAsCreatorPage.tsx",
+        "frontend/src/pages/TermsDisclaimerPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-existing-generated-marketing-images-to-match-the-black-white-visual-direction-monochrome-while-keeping-the-same-filenames-paths-so-existing-references-continue-to-work",
+      "featureTitle": "Update existing generated marketing images to match the black & white visual direction (monochrome) while keeping the same filenames/paths so existing references continue to work.",
+      "files": [],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

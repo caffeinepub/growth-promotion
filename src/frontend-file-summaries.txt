@@ -1,0 +1,21 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup for all 6 pages (Home, Join Creator, Hire Creators, About, Contact, Terms) wrapped in a shared SiteLayout.",
+  "frontend/src/components/SiteLayout.tsx": "Shared layout wrapper component that renders TopNav, page content, and SiteFooter on all routes.",
+  "frontend/src/components/TopNav.tsx": "Responsive navigation header with logo, GROWTH PROMOTION brand name, navigation links, and mobile menu toggle using monochrome styling.",
+  "frontend/src/components/SiteFooter.tsx": "Site-wide footer with GROWTH PROMOTION brand info, quick links, trust section, disclaimer snippet, and caffeine.ai attribution with monochrome heart icon.",
+  "frontend/src/pages/HomePage.tsx": "Home page with hero section, two CTA buttons, benefits for brands/creators, trust section, and final CTA using monochrome black & white styling throughout.",
+  "frontend/src/pages/JoinAsCreatorPage.tsx": "Creator registration page with benefits section and form (name, Instagram username, followers, category, price, WhatsApp) with validation and success confirmation using monochrome styling.",
+  "frontend/src/pages/HireCreatorsPage.tsx": "Brand enquiry page with 3-step process explanation and form (brand name, budget, promotion type, target audience, contact) with validation and success confirmation using monochrome styling.",
+  "frontend/src/pages/AboutUsPage.tsx": "About page explaining GROWTH PROMOTION platform mission, who it serves (brands and creators), trust points, name options, and how the platform works with monochrome styling.",
+  "frontend/src/pages/ContactUsPage.tsx": "Contact page with WhatsApp-first support CTA, alternative contact methods (email), response time guidance, and FAQ section using monochrome styling.",
+  "frontend/src/pages/TermsDisclaimerPage.tsx": "Legal page with disclaimer (no Instagram/Meta affiliation, no guarantee of results) and terms of use in simple, beginner-friendly language using monochrome styling.",
+  "frontend/src/content/brand.ts": "Brand name configuration exporting \"GROWTH PROMOTION\" as the site name with two alternative name options (BrandCollab, InstaPartner).",
+  "frontend/src/content/contact.ts": "Contact information placeholders for WhatsApp number, support email, and response time text.",
+  "frontend/src/lib/validation.ts": "Form validation helpers for creator registration and brand enquiry forms with simple, user-friendly error messages in Simple English.",
+  "frontend/src/hooks/useCreatorRegistration.ts": "React Query mutation hook for submitting creator registration forms to the backend with error handling.",
+  "frontend/src/hooks/useBrandEnquiry.ts": "React Query mutation hook for submitting brand enquiry forms to the backend with error handling.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching and saving user profiles with proper actor dependency handling.",
+  "frontend/src/index.css": "Global styles with professional black & white monochrome color system using OKLCH, supporting both light and dark modes with grayscale palette.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Inter font family, custom shadows, and extended theme matching the professional monochrome design system.",
+  "frontend/index.html": "HTML entry point with SEO-friendly title and description for the GROWTH PROMOTION platform."
+}
